@@ -13,6 +13,8 @@
 <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
 <title>Carmen Iglesias · Gestión</title>
 <meta name="robots" content="noindex, nofollow">
+<script>/* «Entrar a la demo» funciona aunque se pulse antes de que acabe de cargar la app */
+function entrar(){var w=document.getElementById('welcome');if(w)w.style.display='none';try{sessionStorage.setItem('ci-in','1')}catch(e){}}</script>
 <script>
 /* Librerías y fuentes: la app lleva su propia copia (carpetas lib/ y fuentes/), así no depende
    de servidores de terceros ni envía datos de quien la abre a Google. Si no están (por ejemplo,
